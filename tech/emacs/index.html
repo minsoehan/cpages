@@ -10,7 +10,7 @@
 </span></span><span style=display:flex><span>(with-eval-after-load <span style=color:#a5d6ff>&#39;dired</span>
 </span></span><span style=display:flex><span>  (<span style=color:#79c0ff>keymap-set</span> <span style=color:#79c0ff>dired-mode-map</span> <span style=color:#a5d6ff>&#34;C-d&#34;</span> <span style=color:#d2a8ff;font-weight:700>#&#39;</span><span style=color:#79c0ff>dired-jump</span>)</span></span></code></pre></div></div><h2 class=mb0 id=multiple-cursor>Multiple Cursor</h2><p>Multiple cursor is easy in Emacs. It is just to install a package and set keymap.</p><div class=code-header><div class=text>~</div><div class=copy-code-below><i class="fa-solid fa-copy"></i></div><div class=highlight><pre tabindex=0 style=color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none><code class=language-sh data-lang=sh><span style=display:flex><span>M-x package-install RET multiple-cursor RET</span></span></code></pre></div></div><div class=code-header><div class=text>~/.emacs</div><div class=copy-code-below><i class="fa-solid fa-copy"></i></div><div class=highlight text=~/.emacs><pre tabindex=0 style=color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none><code class=language-elisp data-lang=elisp><span style=display:flex><span>(<span style=color:#79c0ff>keymap-global-set</span> <span style=color:#a5d6ff>&#34;C-&gt;&#34;</span> <span style=color:#a5d6ff>&#39;mc/mark-next-like-this</span>)
 </span></span><span style=display:flex><span>(<span style=color:#79c0ff>keymap-global-set</span> <span style=color:#a5d6ff>&#34;C-&lt;&#34;</span> <span style=color:#a5d6ff>&#39;mc/mark-previous-like-this</span>)
-</span></span><span style=display:flex><span>(<span style=color:#79c0ff>keymap-global-set</span> <span style=color:#a5d6ff>&#34;M-.&#34;</span> <span style=color:#a5d6ff>&#39;mc/mark-all-like-this</span>)</span></span></code></pre></div></div><h2 class=mb0 id=opening-external-application>Opening External Application</h2><p>To open external application like terminal is pressing <code>M-&</code> followed by <application-name>like <code>M-& alacritty</code>. But it also opens a mini buffer inside Emacs itself. It is not desirable. To handle it, the following function is good.</p><div class=code-header><div class=text>~/.emacs</div><div class=copy-code-below><i class="fa-solid fa-copy"></i></div><div class=highlight text=~/.emacs><pre tabindex=0 style=color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none><code class=language-elisp data-lang=elisp><span style=display:flex><span>(defun <span style=color:#79c0ff>my/open-alacritty</span> ()
+</span></span><span style=display:flex><span>(<span style=color:#79c0ff>keymap-global-set</span> <span style=color:#a5d6ff>&#34;M-.&#34;</span> <span style=color:#a5d6ff>&#39;mc/mark-all-like-this</span>)</span></span></code></pre></div></div><h2 class=mb0 id=opening-external-application>Opening External Application</h2><p>To open external application like terminal is pressing <code>M-&</code> followed by application-name like <code>M-& alacritty</code>. But it also opens a mini buffer inside Emacs itself. It is not desirable. To handle it, the following function is good.</p><div class=code-header><div class=text>~/.emacs</div><div class=copy-code-below><i class="fa-solid fa-copy"></i></div><div class=highlight text=~/.emacs><pre tabindex=0 style=color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none><code class=language-elisp data-lang=elisp><span style=display:flex><span>(defun <span style=color:#79c0ff>my/open-alacritty</span> ()
 </span></span><span style=display:flex><span>  <span style=color:#a5d6ff>&#34;Open alacritty in the current buffer&#39;s directory without a popup buffer.&#34;</span>
 </span></span><span style=display:flex><span>  (interactive)
 </span></span><span style=display:flex><span>  (let* ((<span style=color:#79c0ff>proj</span> (<span style=color:#79c0ff>project-current</span>))
@@ -118,15 +118,15 @@
 <a href=/tech/>MORE</a></div><div class=categories><h3><a href=/categories/>Categories</a></h3><a href=/categories/tech/>Tech (29)</a>
 <a href=/categories/legal/>Legal (26)</a>
 <a href=/categories/labor-law/>Labor Law (23)</a>
-<a href=/categories/dev/>Dev (6)</a>
 <a href=/categories/linux/>Linux (6)</a>
+<a href=/categories/dev/>Dev (6)</a>
 <a href=/categories/open-diary/>Open Diary (5)</a>
 <a href=/categories>MORE</a></div><div class=tags><h3><a href=/tags/>Tags</a></h3><a href=/tags/leave-and-holiday/>Leave and Holiday (7)</a>
 <a href=/tags/dash/>Dash (5)</a>
 <a href=/tags/astro/>Astro (4)</a>
 <a href=/tags/osh/>Osh (4)</a>
-<a href=/tags/script/>Script (3)</a>
 <a href=/tags/cloudflare/>Cloudflare (3)</a>
+<a href=/tags/hugo/>Hugo (3)</a>
 <a href=/tags/>MORE</a></div><div class=latest-posts><h3>Latest Posts</h3><a href=/others/emacs/>GNU Emacs</a>
 <a href=/open-diary/neovim/>Open GUI and Termianl in Neovim</a>
 <a href=/open-diary/aur/>ArchLinux Users Repository (AUR)</a>
